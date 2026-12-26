@@ -1,0 +1,44 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: https://CutiePi-Shell.github.io/apt-repo
+Label: Organization APT Repository
+Suite: stable
+Codename: stable
+Version: 1.0
+Architectures: arm64
+Components: main
+Description: Centralized Debian packages for the organization
+Date: Sat, 26 Dec 2026 12:08:30 +0000
+MD5Sum:
+ f2403a2159b1f1a29b3f61a05d129a37              266 Release
+ 2f868774e19d98956fcbeaaa1adffaef            13869 main/binary-arm64/Packages
+ a33eb087f3fe6c5d802a25bc77c5b052             3589 main/binary-arm64/Packages.gz
+SHA1:
+ 26b910cec6303fc081184f20d4d12cf6867196a2              266 Release
+ a73ee0f889433d59be23b394b1d37ee3e47d6447            13869 main/binary-arm64/Packages
+ 2fa7d75bd9967d4c5db508d59024da5fc7fda181             3589 main/binary-arm64/Packages.gz
+SHA256:
+ 496dffaed3f6cdc5db8ec27a7709fa7f2e7f84627f862fb1a3ecd77a59212ee7              266 Release
+ 79d0882531616dea62e78a7c3ff0947e860965573480239ff570a3d9016e6678            13869 main/binary-arm64/Packages
+ 588ad56e4e02c79bf10515d05470b810f0ebde1504f7c910c1be43f7a22c49c6             3589 main/binary-arm64/Packages.gz
+SHA512:
+ a650043f5f5aedf7eb37248a762d5835daf98a54c2fa542dc9c2764be56a5fb3a86398d7a19db7df940eb91d734b30e4d0bab6d3ad45dd280db2c6403c0cca55              266 Release
+ 47872ec82ffbc4ae73cbcaf8edf952813b0340434c08a3e0c3d0226c006c9942302974f37ec97e8df2b69c1cc6f4db238c8ad71512d08c61034586fba7df673b            13869 main/binary-arm64/Packages
+ ec6b7c3c7664ba91257af3baa14cb17e249b495cd331ada06fc2ece683e9864c7f468a3cf782ba5f8b7005013b936adec66aa10d1d5eeac71ea1cb57558ff673             3589 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE1eOwtLCgwbh027RqqbDh1XAkof4FAmsvrj4ACgkQqbDh1XAk
+of5sWA//an9nRmBaWfBhxK431c1vESYddAXDGsK6pOKxUndC8Fqpit3Xr/zbAkQV
+XSqrPB58T24iZWsWCQq/CHR1s53e2oF2xZIc/nkAfQZJyCUhLOi95mzhXSubh/AW
+qshJb+EteiWl3QGFtwyWVTKT1YCt2z0H0FAFzUgXmxANdQJ7RORjRMC221c8mtXf
+pzEGs9xNfXmTAnCTRDjiqbtjlx7tl+6rWzuFxwaAOgWWff+LnhaR5CJ5pzqHiv01
+ddCcnuLypUR8IdO3X+IhGL/TjYnTkTOSNPUqrTnTOpjsqFyb0yrVl4qtGs9XthWN
+eu5ZWJG+t1qa701kNtnLffmsjyu8moW6YiRk5B0c6xPMS8V1UqkL0TihYkSdKTIJ
+zfvj6ERZpYEhA2GdyDGwX4HpulJcCSs/zQm4ZqNt1hoWIYGOs8VSt7VT1XGY606N
+Kq42/1gZiuWS+2dYE9wfHtvy6GCCZN/qwKbItT3esQNLZeo1aC4uPwPp9q38dOlN
+D2aS4iCeSi9v6o3K71A/tIMkqzS58ZGfnGsypbgFt8n7Ye7Cs57i+zQCxpzYR54H
+7ldGS9WxeYYGdALoQSiSHwSYOR9N3gZEJMjXtm3AMxsbeaYG+99wYD8EXXpS15a7
+ILn1zZHRdSNSQFlL0DqkSRGyIUn9juAQ/ENi/S/SEUTle+1P0HU=
+=87NK
+-----END PGP SIGNATURE-----
