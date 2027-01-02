@@ -1,0 +1,25 @@
+Origin: https://CutiePi-Shell.github.io/apt-repo
+Label: Organization APT Repository
+Suite: stable
+Codename: stable
+Version: 1.0
+Architectures: arm64
+Components: main
+Description: Centralized Debian packages for the organization
+Date: Sat, 02 Jan 2027 04:05:00 +0000
+MD5Sum:
+ 414d9a9bd85f2bc455e4609a59a54433              266 Release
+ 227f66f2f8788f173e67bd8b21271623            19814 main/binary-arm64/Packages
+ 0d0dcfee10fbf632b58ed21df52fea78             4965 main/binary-arm64/Packages.gz
+SHA1:
+ 0b0faf473b2f2f8d0fe9d934004220408ef32edf              266 Release
+ 4dc02ee70bcefc8f002caae6763eac4462ac2ca8            19814 main/binary-arm64/Packages
+ 0a49b729c6fd2f4f12b52724c7932cf5c5cd2da4             4965 main/binary-arm64/Packages.gz
+SHA256:
+ 70ad5d16e16fcc5eee95a1e818a1e1cb8cdc6ef5a9d966993e42829ce3399022              266 Release
+ 7ff264fbf1964cb0bba46bdcd70e59b27883d927abc15da1535be8d483ede64a            19814 main/binary-arm64/Packages
+ 7e70013d2e3f6774771ce71a487bcd4efb8c7386422372c5a9176f953258c098             4965 main/binary-arm64/Packages.gz
+SHA512:
+ 12227f57ede2c06814cd69c91cb47256b6988fa00329c03a35cf964f46a2c056d7c46603b27c61afb6600f57bac2874281cefe3d47c125cbe1b673e03873e7f3              266 Release
+ eb7926f019b9069a885a85c5526021e183cab4cc4a5affecc3abb2236fb26e5ebf8f456e7cf9f35dd68db46385a79e23130883693dc963869fe10276a288dc9e            19814 main/binary-arm64/Packages
+ 3f8d393d3704d5493eae88a2005ec7575fe74a35143d0f82908502160a084dff7ceb4f18743e933331bf1392abe70ecdeac0f68883843c7699565ced81835783             4965 main/binary-arm64/Packages.gz

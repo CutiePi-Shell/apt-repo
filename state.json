@@ -1,0 +1,82 @@
+{
+  "libcutiesysteminfo": {
+    "sha": "b84c2bd1c08a5e691eb47863f6586d7917e1807b",
+    "date": "2026-11-20 14:37:59 UTC",
+    "packages": "libcutiesysteminfo-dev, libcutiesysteminfo, qml6-module-cutiesysteminfo"
+  },
+  "libcutiescreenlock": {
+    "sha": "6568b14d4e998358ee5efe7e0fc919c402b28cfd",
+    "date": "2026-11-20 14:38:17 UTC",
+    "packages": "libcutiescreenlock, qml6-module-cutiescreenlock, libcutiescreenlock-dev"
+  },
+  "libcutiestore": {
+    "sha": "9eb6fbf8956e84c90194b5a2ec9dfee5d501bc0b",
+    "date": "2026-11-20 14:38:45 UTC",
+    "packages": "libcutiestore-dev, qml6-module-cutiestore, libcutiestore"
+  },
+  "cutie-settings": {
+    "sha": "94201d20db5cb02242dbef5beb707d926e7727da",
+    "date": "2026-11-20 14:39:05 UTC",
+    "packages": "cutie-settings"
+  },
+  "cutie-browser": {
+    "sha": "bb86e67ad0412b02b9ee3037cb8cc790eb58a139",
+    "date": "2026-11-20 14:39:49 UTC",
+    "packages": "cutie-browser"
+  },
+  "libcutiewaydroid": {
+    "sha": "8e43a403ad468ec36dae0f39f7f2cecc2a252194",
+    "date": "2026-11-20 15:11:45 UTC",
+    "packages": "qml6-module-cutiewaydroid, libcutiewaydroid-dev, libcutiewaydroid"
+  },
+  "libcutiedatetime": {
+    "sha": "6289af74890387db391f19d41f1b326769e32b42",
+    "date": "2026-11-20 15:12:06 UTC",
+    "packages": "libcutiedatetime, qml6-module-cutiedatetime, libcutiedatetime-dev"
+  },
+  "libcutiedesktopfileparser": {
+    "sha": "189d79a3cb5266cb6d8da593d2eb4aaf7a35ff31",
+    "date": "2026-11-20 15:12:27 UTC",
+    "packages": "libcutiedesktopfileparser, libcutiedesktopfileparser-dev, qml6-module-cutiedesktopfileparser"
+  },
+  "cutie-calendar": {
+    "sha": "c49ed3f9b75ff747c6a4fee1f0712c5fedc1d083",
+    "date": "2026-12-30 13:26:26 UTC",
+    "packages": "cutie-calendar"
+  },
+  "cutie-chess": {
+    "sha": "75f71093261f605f407f8c98a79880d572ec5c67",
+    "date": "2027-01-01 14:12:04 UTC",
+    "packages": "cutie-chess"
+  },
+  "cutie-clock": {
+    "sha": "657d3ac0fc2a61a44fe4cff01a46a0dc5b362171",
+    "date": "2027-01-01 14:12:17 UTC",
+    "packages": "cutie-clock"
+  },
+  "cutie-photos": {
+    "sha": "bab8ed3db3edf1eb86678aeb8b45c6ab906943b6",
+    "date": "2027-01-01 14:12:37 UTC",
+    "packages": "cutie-photos"
+  },
+  "cutie-qrscanner": {
+    "sha": "c31cc3c885db7f888a927db0250f315dcb23e5d5",
+    "date": "2026-12-30 13:28:01 UTC",
+    "packages": "cutie-qrscanner"
+  },
+  "cutie-sensors": {
+    "sha": "c61f92737e944ebfc9e49cebba734e93e7d5f8f1",
+    "date": "2026-12-30 13:28:16 UTC",
+    "packages": "cutie-sensors"
+  },
+  "cutie-video": {
+    "sha": "032c31ef7731f884030bf84bfc7d7e87be5fff51",
+    "date": "2026-12-30 13:28:41 UTC",
+    "packages": "cutie-video"
+  },
+  "cutie-system-monitor": {
+    "sha": "e0215a160d66975f1ce5ae7a37a5e8709af35783",
+    "date": "2026-12-30 13:29:05 UTC",
+    "packages": "cutie-sysmonitor"
+  }
+}
